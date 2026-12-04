@@ -1,0 +1,22 @@
+backend:
+  name: github
+  repo: mobile-ali/Mobile-ALI
+  branch: main
+  # برای ورود امن، GitHub OAuth لازم است؛ راه‌اندازی آن باید جداگانه انجام شود.
+
+media_folder: "images/products"
+public_folder: "/images/products"
+
+collections:
+  - name: "products"
+    label: "محصولات"
+    folder: "products"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "نام محصول", name: "title", widget: "string" }
+      - { label: "قیمت", name: "price", widget: "string", required: false }
+      - { label: "عکس محصول", name: "image", widget: "image", required: false }
+      - { label: "توضیحات", name: "body", widget: "markdown", required: false }
